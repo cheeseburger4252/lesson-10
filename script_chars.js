@@ -1,7 +1,7 @@
- const urlParams = new URLSearchParams(window.location.search);
-const id = urlParams.get('id');
-let url = 'https://raw.githubusercontent.com/cheeseburger4252/lesson-10/main/db.json'
-let gaemsArray
+//  const urlParams = new URLSearchParams(window.location.search);
+// const id = urlParams.get('id');
+// let url = 'https://raw.githubusercontent.com/cheeseburger4252/lesson-10/main/db.json'
+// let gaemsArray
 
 var settings = {
   "async": true,
