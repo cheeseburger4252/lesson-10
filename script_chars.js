@@ -10,7 +10,7 @@ var settings = {
   "method": "GET",
   "headers": {
     "content-type": "application/json",
-    "x-apikey": "<6b143f236a73864ea8effdd2>",
+    "x-apikey": "6b143f236a73864ea8effdd2",
     "cache-control": "no-cache"
   }
 }
