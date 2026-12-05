@@ -55,7 +55,7 @@
         {
             "id": 1,
             "name": "Jonny Silverhand",
-            "game_id": 1,
+            "game": "Cyberpunk 2077",
             "price": 202.3,
             "description":"A cool rocker guy with a metal arm and an attitude stuck in your head, literally.",
             "photo_url":"https://images.cgames.de/images/gsgp/290/cyberpunk-2077_6381969.jpg"
@@ -63,7 +63,7 @@
         {
             "id": 2,
             "name": "Gerald",
-            "game_id": 2,
+            "game": "The Wicher 3",
             "price": 350,
             "description":"A cool guy riding a horce Plotva and finting evil",
             "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFURKQNKgQzF1j7oKFcmEnSr3ACBtKUhQu-gYnPqJ79MBY6S5l2_Wr65u_&s=10"
@@ -71,7 +71,7 @@
         {
             "id": 3,
             "name": "Gordon Freeman",
-            "game_id": 3,
+            "game": "Halflife 2",
             "price": 1.99,
             "description":"Costs just as much as a beer, and will never interrupt you.",
             "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStvq9wKufB0c8VjwLDAKj5ABSEgz1ue3cDwV84sUEM2g&s"
@@ -79,7 +79,7 @@
         {
             "id": 4,
             "name": "Steve",
-            "game_id": 4,
+            "game": "Minceraft",
             "price":2500,
             "description":"Not wery talkative, but he is strong enough to carry anything.",
             "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIBtBMlGnbH0FAhkE2pxviNjFyee98WfyuHQcx6szZSzFLqnO6IC6ug38&s=10"
@@ -87,7 +87,7 @@
         {
             "id": 5,
             "name": "Sans",
-            "game_id": 5,
+            "game": "Undertale",
             "price": -10,
             "description":"Has awful jokes",
             "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjc42YM445X1U0WzOEwC6MlL8PFz6J3OC9C0lN87hlJw&s=10"
@@ -95,7 +95,7 @@
         {
             "id": 6,
             "name": "Barbar",
-            "game_id": 6,
+            "game": "CLesh Rajal",
             "price": 1,
             "description":"ARRRGH!, RRAH!",            
             "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSOCVR-QhW9I6_B9_suE29mp8L9x-Yn299qD3VARh0jg&s=10"
