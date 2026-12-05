@@ -3,29 +3,33 @@ const id = urlParams.get('id');
 let url = 'https://raw.githubusercontent.com/cheeseburger4252/lesson-10/main/db.json'
 let gaemsArray
 
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "https://databas-d819.restdb.io/rest/personaji",
+  "method": "GET",
+  "headers": {
+    "content-type": "application/json",
+    "x-apikey": "<6b143f236a73864ea8effdd2>",
+    "cache-control": "no-cache"
+  }
+}
+
 let params = $('.filters input').serialize();
 console.log(params);
 $("#tog").attr('disabled', true);
-$.ajax(`https://raw.githubusercontent.com/cheeseburger4252/lesson-10/main/db.json`,
-    {
-        dataType: 'json',
-        success: function(result)
+$.ajax(settings).done(function(result)
         {
             console.log(result);
-            result.games.forEach(game => {
-                $('.container').append(`
+            result.forEach(char => {
+                $('.char').append(`
                     <div class="game">
-                        <h3>${game.name}</h3>
-                        <img src="${game.photo_url}" alt="">
-                        <p><b>Developers:</b> ${game.developers}</p>
-                        <p><b>Year:</b> ${game.release_date}</p>
-                        <p><b>Description:</b>${game.description}</p>
-                        <a href="https://store.steampowered.com">Buy</a>
+                        <h3>${char.name}</h3>
+                        <img src="${char.photo_url}" alt="">
+                        <p><b>Game:</b> ${char.game}</p>
+                        <p><b>Price:</b> ${char.price}</p>
+                        <p><b>Description:</b>${char.description}</p>
+                        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Buy</a>
                     </div>`);  
             });
-        },
-        error: function(xhr)
-        {
-            console.log(xhr.statusText);
-        }
-    })
+        })
