@@ -14,22 +14,22 @@ var settings = {
     "cache-control": "no-cache"
   }
 }
-
-let params = $('.filters input').serialize();
-console.log(params);
-$("#tog").attr('disabled', true);
-$.ajax(settings).done(function(result)
-        {
-            console.log(result);
-            result.forEach(char => {
-                $('.char').append(`
-                    <div class="game">
-                        <h3>${char.name}</h3>
-                        <img src="${char.photo_url}" alt="">
-                        <p><b>Game:</b> ${char.game}</p>
-                        <p><b>Price:</b> ${char.price}</p>
-                        <p><b>Description:</b>${char.description}</p>
-                        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Buy</a>
-                    </div>`);  
-            });
-        })
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
+// $("#tog").attr('disabled', true);
+// $.ajax(settings).done(function(result)
+//         {
+//             console.log(result);
+//             result.forEach(char => {
+//                 $('.char').append(`
+//                     <div class="game">
+//                         <h3>${char.name}</h3>
+//                         <img src="${char.photo_url}" alt="">
+//                         <p><b>Game:</b> ${char.game}</p>
+//                         <p><b>Price:</b> ${char.price}</p>
+//                         <p><b>Description:</b>${char.description}</p>
+//                         <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Buy</a>
+//                     </div>`);  
+//             });
+//         })
